@@ -2,10 +2,10 @@
 
 ## Obtaining
 
-Found like apples, destroy oak leaves until one or more drops
+Found in End City Chests and Plains Village Houses
 
 ## Crafting
 
-![Berry to Bean](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/raw/master/images/berry_to_bean.png)
+![Berry to Bean](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/blob/master/images/new/coffeeberry.png?raw=true)
 
 Put in a crafting table to get a coffee bean
