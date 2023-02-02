@@ -2,12 +2,12 @@
 
 ## Obtaining
 
-![Berry to Bean](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/raw/master/images/berry_to_bean.png)
+![Berry to Bean](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/blob/master/images/new/coffeeberry.png?raw=true)
 
-Put one [Coffee Berry](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Berry) in a crafting table to get a coffee bean
+Put one [Coffee Berry](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Berry) in a crafting table to get two Coffee Beans
 
 ## Usage
 
-![Roast Bean](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/raw/master/images/roast_bean.png)
+![Light Roast Bean](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/blob/master/images/new/lightroast.png?raw=true)
 
 But a coffee bean in a furnace to roast it
