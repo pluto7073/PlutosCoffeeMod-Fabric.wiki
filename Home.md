@@ -2,7 +2,7 @@
 
 ![](https://img.shields.io/github/v/release/pluto7073/PlutosCoffeeMod-Fabric?label=Latest%20Release&style=for-the-badge) ![](https://img.shields.io/badge/enviornment-both-brightgreen?style=for-the-badge) ![](https://img.shields.io/badge/modloader-fabric-blue?style=for-the-badge)
 
-## Warning: Wiki is not up to date with version 2.3 and thus does not include information on coffee grinders or the espresso machine
+> Warning: Wiki is not up to date with version 2.3 and thus does not include information on coffee grinders or the espresso machine
 
 Create your very own coffee shop!
 
