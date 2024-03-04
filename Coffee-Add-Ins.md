@@ -10,7 +10,7 @@ Here are the things you can add to your coffee and what they do!
 
 ## The Classic - Milk
 
-However, you are not in fact, adding a whole bucket of milk to your coffee.  That would be stupid.  Instead, we have a new item. The milk bottle.  Just craft 4 glass bottles with a bucket of milk to get 4 Milk Bottles.
+However, you are not in fact, adding a whole bucket of milk to your coffee.  That would be stupid.  Instead, we have a new item. The milk bottle.  Just craft 4 glass bottles with a bucket of milk to get 4 Milk Bottles.  You can also use an empty bottle on a bow to get a milk bottle.
 
 ![Crafting Recipe](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/blob/master/images/new/milkbottle.png?raw=true)
 
