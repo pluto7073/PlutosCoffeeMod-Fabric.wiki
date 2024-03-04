@@ -1,4 +1,4 @@
-
+> This page is not currently up to date with 2.3.x
 
 Use the Stonecutter to grind your coffee beans.
 Use a coffee bean of any roast type in a stonecutter to get 4 Ground Coffee Beans
