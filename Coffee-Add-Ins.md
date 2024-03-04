@@ -1,3 +1,5 @@
+> This page is not fully up to date with 2.3.x
+
 There are many (4) things that you can add to a cup of coffee.  But first, you need a workstation to do it!
 
 To craft a coffee workstation, all you need is 2 stone blocks and 2 oak planks.
