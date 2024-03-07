@@ -2,7 +2,7 @@
 
 ![](https://img.shields.io/github/v/release/pluto7073/PlutosCoffeeMod-Fabric?label=Latest%20Release&style=for-the-badge) ![](https://img.shields.io/badge/enviornment-both-brightgreen?style=for-the-badge) ![](https://img.shields.io/badge/modloader-fabric-blue?style=for-the-badge)
 
-> ***Warning:*** Wiki is not fully up-to-date with version 2.3.x and thus some information may be outdated.  Pages should have a warning at the top stating that the page is or isn't updated.
+> ***Warning:*** Wiki is not fully up-to-date with version 2.3.x and thus some information may be outdated.  Pages should have a warning at the top stating that the page is or isn't updated.  (If the page doesn't have a warning, then it wasn't affected by 2.3.x)
 
 Create your very own coffee shop!
 
