@@ -6,7 +6,7 @@ Found in End City Chests and Plains Village Houses
 
 ## Growing
 
-Plant the Coffee Cherry on tilled Farmland, and wait for it to sprout Red Berries on it.  Harvest it like a potato.
+Plant the Coffee Cherry on tilled Farmland, and wait for it to sprout Red Berries on it.  Harvested similar to sweet berries.  Right clicking the fully grown plant will pick 2-3 cherries from the crop and more will grow soon.
 
 ## Crafting
 
