@@ -1,0 +1,23 @@
+The following is a complete list of the blocks and items this mod adds, as well as links to their pages if they have them.
+
+- [Coffee Cherry / Coffea Plant](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Cherry)
+- Coffee Bean
+- [Light Roast Coffee Bean](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Roasting-the-Coffee-Beans)
+- [Medium Roast Coffee Bean](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Roasting-the-Coffee-Beans)
+- [Dark Roast Coffee Bean](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Roasting-the-Coffee-Beans)
+- [Espresso Roast Coffee Bean](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Roasting-the-Coffee-Beans)
+- [Ground Light Roast](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Grinding-Coffee)
+- [Ground Medium Roast](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Grinding-Coffee)
+- [Ground Dark Roast](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Grinding-Coffee)
+- [Ground Espresso Roast](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Grinding-Coffee)
+- Used Coffee Grounds
+- [Caramel](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Add-Ins#caramel)
+- [Mocha Syrup](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Add-Ins#mocha-syrup)
+- [Milk Bottle](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Add-Ins#milk)
+- Brewed Coffee
+- Espresso Shot
+- Latte
+- [Coffee Workstation](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Workstation)
+- [Coffee Brewer](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Brewer)
+- [Coffee Grinder](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Grinder)
+- Espresso Machine
