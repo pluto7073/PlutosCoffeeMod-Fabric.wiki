@@ -4,7 +4,3 @@
 # [Step 3: Grinding the Grounds](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Making-Coffee-Grounds)
 # [Step 4: Brewing Coffee](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Brewing-Coffee)
 # [Step 5: Add-Ins](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Add-Ins)
-## [Milk](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Add-Ins#the-classic---milk)
-## [Sugar](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Add-Ins#another-classic---sugar)
-## [Caramel](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Add-Ins#caramel)
-## [Mocha Syrup](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Add-Ins#mocha-syrup)
