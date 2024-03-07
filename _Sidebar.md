@@ -1,4 +1,5 @@
 # [Home](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki)
+# [Blocks & Items](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Mod-Blocks-and-Items)
 # [Step 1: The Coffee Cherry](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Cherry)
 # [Step 2: Roasting the Beans](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Roasting-the-Coffee-Beans)
 # [Step 3: Grinding Coffee](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Grinding-Coffee)
