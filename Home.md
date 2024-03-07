@@ -16,8 +16,6 @@ Pluto's Coffee Mod adds coffee and related features into the game
 ### Cross Mod Features
 - Coffee will hydrate you in the [Dehydration](https://www.curseforge.com/minecraft/mc-mods/dehydration) mod
 
-### More Information on [The Wiki](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki)
-
 ### Forge Version?
 I have no plans to make a Forge version of this mod, however if you would like to do so go ahead as long as you link back to the original mod.
 
