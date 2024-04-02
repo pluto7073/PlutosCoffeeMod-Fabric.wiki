@@ -1,4 +1,4 @@
-> This page is up-to-date with Version [2.3.1](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/releases/tag/v1.20.1-2.3.1-LTS)
+> This page is not up-to-date with Version [3.0](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/releases/tag/v1.20.1%2B3.0)
 
 Another way to customize your coffee or latte is to add things to it.  This can be done with a [Coffee Workstation](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/wiki/Coffee-Workstation).
 
