@@ -1,4 +1,4 @@
-# Coffee Cherry ![](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/raw/master/src/main/resources/assets/plutoscoffee/textures/items/coffee_berry.png)
+# Coffee Cherry ![](https://github.com/pluto7073/PlutosCoffeeMod-Fabric/raw/master/src/main/resources/assets/plutoscoffee/textures/item/coffee_cherry.png)
 
 ## Obtaining
 
